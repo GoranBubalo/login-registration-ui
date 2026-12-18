@@ -4,15 +4,15 @@
 <head>
     <title>Login</title>
     <meta charset="UTF-8">
-    <meta name="author" content="Chris Mills" />
-    <meta name="description" content="This page is used for learning HTML, CSS for Frontend" />
+    <meta name="author" content="Goran Bubalo" />
+    <meta name="description" content="page used for login" />
     <!--Add page icon-->
 </head>
 
 <!--This will be used to display Login part of UI-->
 
 <body>
-    <form id="login-form">
+    <form id="login-form" name="login-data"> <!--Need to add Action to show where this form will send the data-->
         <formset>
             <h1>Login</h1>
             <label for="username"><small>Username</small></label><br>
@@ -24,7 +24,8 @@
             <button type="button">Login</button>
             <br><br><br>
             <small>Have no aacount yet?</small>
-
+            <br>
+            <small><a href="../Registration/signup.html">SIGN UP</a></small>
         </formset>
     </form>
 </body>
